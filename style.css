@@ -106,7 +106,7 @@ a { color: inherit; text-decoration: none; }
   height: 60px;
 }
 .nav__logo { font-weight: 800; font-size: 1rem; color: var(--ink); letter-spacing: -0.2px; }
-.nav__links { display: flex; align-items: center; gap: 1rem; margin-left: 1.5rem; }
+.nav__links { display: flex; align-items: center; gap: 1rem; margin-left: auto; }
 .nav__link { color: var(--muted); font-size: 0.88rem; font-weight: 500; white-space: nowrap; transition: color 0.15s; }
 .nav__link:hover { color: var(--ink); }
 .nav__burger { display: none; background: none; border: none; color: var(--ink); font-size: 1.4rem; cursor: pointer; }
@@ -1241,6 +1241,23 @@ a { color: inherit; text-decoration: none; }
   .chat { padding: 3.5rem 0; }
   .chat__cal { min-height: 560px; border-radius: 12px; }
 }
+
+/* ── LANGUAGE SWITCHER ── */
+.lang {
+  display: flex; align-items: center; gap: 2px;
+  margin-left: 1rem; flex-shrink: 0;
+  background: var(--surface); border: 1px solid var(--border);
+  border-radius: 50px; padding: 3px;
+}
+.lang__opt {
+  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.4px;
+  color: var(--muted); padding: 0.3rem 0.6rem; border-radius: 50px;
+  line-height: 1; transition: background .15s, color .15s;
+}
+.lang__opt:hover { color: var(--accent); }
+.lang__opt--on { background: var(--accent); color: #fff; }
+.lang__opt--on:hover { color: #fff; }
+@media (max-width: 960px) { .lang { margin-left: auto; margin-right: 0.75rem; } }
 
 /* "Chat with me" sits in the right-hand group, left of the YouTube button */
 .nav__chat {
