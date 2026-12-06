@@ -1244,19 +1244,26 @@ a { color: inherit; text-decoration: none; }
 
 /* ── LANGUAGE SWITCHER ── */
 .lang {
-  display: flex; align-items: center; gap: 2px;
+  display: flex; align-items: center; gap: 3px;
   margin-left: 1rem; flex-shrink: 0;
   background: var(--surface); border: 1px solid var(--border);
-  border-radius: 50px; padding: 3px;
+  border-radius: 50px; padding: 4px;
 }
 .lang__opt {
-  font-size: 0.72rem; font-weight: 800; letter-spacing: 0.4px;
-  color: var(--muted); padding: 0.3rem 0.6rem; border-radius: 50px;
-  line-height: 1; transition: background .15s, color .15s;
+  display: flex; align-items: center; justify-content: center;
+  padding: 3px; border-radius: 5px; line-height: 0;
+  opacity: 0.55; transition: opacity .15s, background .15s, box-shadow .15s;
 }
-.lang__opt:hover { color: var(--accent); }
-.lang__opt--on { background: var(--accent); color: #fff; }
-.lang__opt--on:hover { color: #fff; }
+.lang__opt:hover { opacity: 1; }
+.lang__flag {
+  display: block; width: 24px; height: 16px;
+  border-radius: 2px; overflow: hidden;
+  /* a white flag needs an edge against a pale bar */
+  box-shadow: 0 0 0 1px rgba(10,22,40,0.18) inset;
+}
+/* a ring rather than a fill, so it reads the same behind any flag
+   (the Kazakh flag is blue, and blue-on-blue muddied) */
+.lang__opt--on { opacity: 1; background: #fff; box-shadow: 0 0 0 2px var(--accent); }
 @media (max-width: 960px) { .lang { margin-left: auto; margin-right: 0.75rem; } }
 
 /* "Chat with me" sits in the right-hand group, left of the YouTube button */
