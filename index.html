@@ -28,7 +28,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="icon" type="image/x-icon" href="favicon.ico" />
   <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="stylesheet" href="style.css?v=202612061128" />
+  <link rel="stylesheet" href="style.css?v=202612061148" />
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -41,16 +41,16 @@
     <div class="container nav__inner">
       <a href="#" class="nav__logo">Sotirios&nbsp;Seridis&nbsp;&#128640;</a>
       <nav class="nav__links">
-        <a href="#companies" class="nav__link">My Companies</a>
-        <a href="#story" class="nav__link">My Story</a>
-        <a href="#chat" class="nav__chat">&#9749;&nbsp;Chat&nbsp;with&nbsp;me</a>
+        <a href="#companies" class="nav__link">Companies</a>
+        <a href="#story" class="nav__link">Story</a>
+        <a href="#chat" class="nav__chat">&#129504;&nbsp;Book&nbsp;Consultation</a>
       </nav>
       <button class="nav__burger" aria-label="Open menu" onclick="toggleMenu()">☰</button>
     </div>
     <div class="nav__mobile" id="mobileMenu">
-      <a href="#companies" onclick="toggleMenu()">My Companies</a>
-      <a href="#story" onclick="toggleMenu()">My Story</a>
-      <a href="#chat" onclick="toggleMenu()">Chat with me</a>
+      <a href="#companies" onclick="toggleMenu()">Companies</a>
+      <a href="#story" onclick="toggleMenu()">Story</a>
+      <a href="#chat" onclick="toggleMenu()">Book Consultation</a>
       <a href="https://www.linkedin.com/in/seridis/" target="_blank">LinkedIn</a>
     </div>
   </header>
@@ -66,8 +66,8 @@
           <p class="hero__sub">I&rsquo;m Sotirios, a <strong>digital marketing veteran (15+ years)</strong> and ex-digital nomad, now running my companies from <strong>Almaty, Kazakhstan</strong>.</p>
           <div class="hero__ctas">
             <a href="#chat" class="btn btn--lg hero__social hero__social--chat">
-              <span class="hero__social-emoji" aria-hidden="true">&#9749;</span>
-              Chat with me
+              <span class="hero__social-emoji" aria-hidden="true">&#129504;</span>
+              Book Consultation
             </a>
           </div>
         </div>
@@ -90,21 +90,23 @@
   <section class="companies" id="companies">
     <div class="container">
       <h2 class="section-title">My companies</h2>
-      <p class="section-sub">What I actually spend my days on, run out of Almaty.</p>
+      <p class="section-sub">Two <strong>performance marketing</strong> businesses, built and run from Almaty &mdash; one a full-service agency, one AI-first.</p>
 
       <div class="companies__grid">
         <a href="https://www.xyzlab.com/" target="_blank" rel="noopener noreferrer" class="co">
           <span class="co__eye">Founder</span>
           <h3 class="co__name">XYZ Lab</h3>
-          <p class="co__domain">xyzlab.com</p>
-          <span class="co__cta">Visit the site &rarr;</span>
+          <p class="co__tag">Full-service performance marketing agency</p>
+          <p class="co__desc"><strong>15+ years</strong> of performance marketing, working with the world&rsquo;s top media agencies, SaaS tools and fast-growing companies.</p>
+          <span class="co__cta">xyzlab.com &rarr;</span>
         </a>
 
         <a href="https://www.mytheon.co/" target="_blank" rel="noopener noreferrer" class="co">
           <span class="co__eye">Founder</span>
           <h3 class="co__name">Mytheon Technologies</h3>
-          <p class="co__domain">mytheon.co</p>
-          <span class="co__cta">Visit the site &rarr;</span>
+          <p class="co__tag">AI-powered performance marketing &amp; analytics</p>
+          <p class="co__desc">Your PPC campaigns, <strong>optimised by AI</strong>. AI-first marketing workflows for SaaS, B2B and eCommerce companies that want to do more with less.</p>
+          <span class="co__cta">mytheon.co &rarr;</span>
         </a>
       </div>
 
@@ -199,9 +201,9 @@
 
   <!-- FLOATING BUTTONS -->
   <div class="floating-btns">
-    <a href="#chat" class="floating-btn floating-btn--chat" aria-label="Chat with me">
-      <span class="floating-btn__label">Chat with me</span>
-      <svg class="floating-btn__icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20 3H4v10c0 2.21 1.79 4 4 4h6c2.21 0 4-1.79 4-4v-3h2c1.11 0 2-.9 2-2V5c0-1.11-.89-2-2-2zm0 5h-2V5h2v3zM4 19h16v2H4z"/></svg>
+    <a href="#chat" class="floating-btn floating-btn--chat" aria-label="Book Consultation">
+      <span class="floating-btn__label">Book Consultation</span>
+      <span class="floating-btn__icon floating-btn__icon--emoji" aria-hidden="true">&#129504;</span>
     </a>
     <a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener noreferrer" class="floating-btn floating-btn--linkedin" aria-label="LinkedIn">
       <span class="floating-btn__label">LinkedIn</span>
