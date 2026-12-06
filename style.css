@@ -242,6 +242,14 @@ a { color: inherit; text-decoration: none; }
   transition: transform .18s, box-shadow .18s, border-color .18s;
 }
 .co:hover { transform: translateY(-4px); border-color: var(--accent); box-shadow: 0 16px 40px rgba(10,22,40,0.12); }
+.co__head { display: flex; align-items: center; gap: 0.9rem; margin-bottom: 1.1rem; }
+.co__id { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.co__logo {
+  width: 56px; height: 56px; flex-shrink: 0;
+  object-fit: contain; background: #fff; padding: 7px;
+  border: 1px solid var(--border); border-radius: 12px;
+}
+.co__head .co__eye { margin-bottom: 0.3rem; }
 .co__eye {
   font-size: 0.66rem; font-weight: 800; letter-spacing: 1.5px;
   text-transform: uppercase; color: var(--accent);
