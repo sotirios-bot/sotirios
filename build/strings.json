@@ -1,0 +1,206 @@
+{
+  "_README": [
+    "Every visible string on the site, keyed by the exact English HTML as it appears in index.html.",
+    "build/i18n.py asserts each 'en' value is present before replacing it, so a drift between",
+    "index.html and this file fails loudly instead of producing a half-translated page.",
+    "RU and KK were machine-translated and need a native review — see 'review' flags below.",
+    "RU uses masculine forms throughout (the subject is male)."
+  ],
+  "_review": "all RU and KK strings pending native review",
+
+  "head": [
+    ["Sotirios Seridis | Founder, Digital Marketing Veteran (15+ Years)",
+     "Сотириос Серидис | Основатель, ветеран digital-маркетинга (15+ лет)",
+     "Сотириос Серидис | Құрылтайшы, digital-маркетинг ардагері (15+ жыл)"],
+    ["Founder of XYZ Lab and Mytheon Technologies. 15+ years in performance marketing, ex-digital nomad, now building from Almaty, Kazakhstan.",
+     "Основатель XYZ Lab и Mytheon Technologies. 15+ лет в performance-маркетинге, экс-цифровой кочевник, работаю из Алматы, Казахстан.",
+     "XYZ Lab және Mytheon Technologies құрылтайшысы. Performance-маркетингте 15+ жыл, бұрынғы цифрлық көшпенді, Алматыдан жұмыс істеймін."],
+    ["Sotirios Seridis | Founder",
+     "Сотириос Серидис | Основатель",
+     "Сотириос Серидис | Құрылтайшы"],
+    ["Full-time founder, ex-digital nomad, 15+ years in tech. Building and running companies from Almaty.",
+     "Основатель на полную, экс-цифровой кочевник, 15+ лет в технологиях. Строю и веду компании из Алматы.",
+     "Толық уақытты құрылтайшы, бұрынғы цифрлық көшпенді, технологияда 15+ жыл. Алматыдан компаниялар құрып, басқарамын."],
+    ["Sotirios Seridis — Founder, Ex-Digital Nomad, 15+ Years in Tech",
+     "Сотириос Серидис — основатель, экс-цифровой кочевник, 15+ лет в технологиях",
+     "Сотириос Серидис — құрылтайшы, бұрынғы цифрлық көшпенді, технологияда 15+ жыл"]
+  ],
+
+  "ui": [
+    [">Skip to content<", ">Перейти к содержанию<", ">Мазмұнға өту<"],
+    [">Story<", ">История<", ">Тарих<"],
+    [">Companies<", ">Компании<", ">Компаниялар<"],
+    [">Content<", ">Контент<", ">Контент<"],
+    [">Now<", ">Сейчас<", ">Қазір<"],
+    ["aria-label=\"Open menu\"", "aria-label=\"Открыть меню\"", "aria-label=\"Мәзірді ашу\""],
+    ["aria-label=\"Primary\"", "aria-label=\"Основная навигация\"", "aria-label=\"Негізгі навигация\""],
+    ["aria-label=\"Language\"", "aria-label=\"Язык\"", "aria-label=\"Тіл\""],
+    ["aria-label=\"Where I have worked\"", "aria-label=\"Где я работал\"", "aria-label=\"Мен қайда жұмыс істедім\""]
+  ],
+
+  "hero": [
+    ["Currently in Almaty, Kazakhstan · GMT+5",
+     "Сейчас в Алматы, Казахстан · GMT+5",
+     "Қазір Алматыда, Қазақстан · GMT+5"],
+    ["Hi, I&rsquo;m <span class=\"mark\">Sotirios",
+     "Привет, я <span class=\"mark\">Сотириос",
+     "Сәлем, мен <span class=\"mark\">Сотириоспын"],
+    ["A Greek who lived in London, Dubai and Singapore, went nomad, and ended up somewhere nobody expected.",
+     "Грек, который жил в Лондоне, Дубае и Сингапуре, стал цифровым кочевником и оказался там, где никто не ожидал.",
+     "Лондонда, Дубайда және Сингапурда тұрған, цифрлық көшпендіге айналған және ешкім күтпеген жерде тұрақтаған грек."],
+    [">15+ years in paid media<", ">15+ лет в performance-маркетинге<", ">Performance-маркетингте 15+ жыл<"],
+    [">2 companies<", ">2 компании<", ">2 компания<"],
+    [">35+ cities<", ">35+ городов<", ">35+ қала<"],
+    [">Book a chat</a>\n            <a href=\"#story\"", ">Записаться на звонок</a>\n            <a href=\"#story\"", ">Қоңырауға жазылу</a>\n            <a href=\"#story\""],
+    ["Read my story ↓", "Моя история ↓", "Менің тарихым ↓"],
+    ["aria-label=\"Portrait of Sotirios Seridis — to be added\"",
+     "aria-label=\"Портрет Сотириоса Серидиса — будет добавлен\"",
+     "aria-label=\"Сотириос Серидистің портреті — қосылады\""],
+    [">TODO — portrait<br>4:5 cut-out<", ">TODO — портрет<br>4:5<", ">TODO — портрет<br>4:5<"],
+    ["Building online</span>", "Строю онлайн</span>", "Онлайн құрамын</span>"],
+    ["Always hiring</span>", "Всегда нанимаю</span>", "Әрқашан жұмысқа аламын</span>"]
+  ],
+
+  "logos": [
+    ["15 years in agency networks and Big Tech",
+     "15 лет в агентских сетях и Big Tech",
+     "Агенттік желілерде және Big Tech-те 15 жыл"],
+    ["<small>Contract</small>", "<small>Контракт</small>", "<small>Келісімшарт</small>"]
+  ],
+
+  "story": [
+    [">My story<", ">Моя история<", ">Менің тарихым<"],
+    ["How I <span class=\"mark\">got here", "Как я <span class=\"mark\">сюда пришёл", "Мен бұл жерге <span class=\"mark\">қалай келдім"],
+    ["I worked in corporate, freelanced, travelled the world and made plenty of mistakes along the way. Then I stopped working on other people&rsquo;s problems and started building my own things &mdash; which is what I do now, full time.",
+     "Я работал в корпорации, фрилансил, путешествовал по миру и совершил немало ошибок по пути. Потом я перестал решать чужие задачи и начал строить своё — этим и занимаюсь сейчас полный рабочий день.",
+     "Корпорацияда жұмыс істедім, фриланспен айналыстым, әлемді араладым және жол бойында көп қате жібердім. Содан кейін басқалардың мәселелерін шешуді тоқтатып, өз ісімді құра бастадым — қазір толық уақытта осымен айналысамын."],
+    [">London</h3>", ">Лондон</h3>", ">Лондон</h3>"],
+    [">Dubai</h3>", ">Дубай</h3>", ">Дубай</h3>"],
+    [">Singapore</h3>", ">Сингапур</h3>", ">Сингапур</h3>"],
+    [">Digital nomad</h3>", ">Цифровой кочевник</h3>", ">Цифрлық көшпенді</h3>"],
+    [">Almaty</h3>", ">Алматы</h3>", ">Алматы</h3>"],
+    ["</span> years</p>", "</span> годы</p>", "</span> жылдар</p>"],
+    ["</span> years · 35+ cities</p>", "</span> годы · 35+ городов</p>", "</span> жылдар · 35+ қала</p>"],
+    ["</span> — now</p>", "</span> — сейчас</p>", "</span> — қазір</p>"],
+    ["Agency networks, big budgets, and the grounding in paid media everything else was built on.",
+     "Агентские сети, большие бюджеты и база в performance-маркетинге, на которой построено всё остальное.",
+     "Агенттік желілер, үлкен бюджеттер және қалғанының бәрі салынған performance-маркетинг негізі."],
+    ["A different market, a different pace, and a first look at building outside Europe.",
+     "Другой рынок, другой темп и первый опыт построения бизнеса за пределами Европы.",
+     "Басқа нарық, басқа қарқын және Еуропадан тыс жерде іс құрудың алғашқы тәжірибесі."],
+    ["Asia-Pacific, and the point where working from anywhere stopped being theoretical.",
+     "Азиатско-Тихоокеанский регион и момент, когда работа из любой точки перестала быть теорией.",
+     "Азия-Тынық мұхиты аймағы және кез келген жерден жұмыс істеу теория болудан қалған сәт."],
+    ["No fixed address, a laptop, and the years that taught me what I actually wanted.",
+     "Без постоянного адреса, с ноутбуком — годы, которые научили меня понимать, чего я действительно хочу.",
+     "Тұрақты мекенжайсыз, ноутбукпен — маған шын мәнінде не қалайтынымды үйреткен жылдар."],
+    ["Settled somewhere nobody expected, running two companies from it.",
+     "Осел там, где никто не ожидал, и веду отсюда две компании.",
+     "Ешкім күтпеген жерде тұрақтап, осы жерден екі компанияны басқарамын."],
+    ["&ldquo;I stopped working on other people&rsquo;s problems and started building my own things.&rdquo;",
+     "«Я перестал решать чужие задачи и начал строить своё.»",
+     "«Басқалардың мәселелерін шешуді тоқтатып, өз ісімді құра бастадым.»"]
+  ],
+
+  "companies": [
+    [">What I do<", ">Чем я занимаюсь<", ">Немен айналысамын<"],
+    [">My companies</h2>", ">Мои компании</h2>", ">Менің компанияларым</h2>"],
+    ["Two performance marketing businesses, built and run from Almaty &mdash; one a full-service agency, one AI-first.",
+     "Два бизнеса в performance-маркетинге, созданные и управляемые из Алматы — одно полносервисное агентство, другое AI-first.",
+     "Алматыда құрылған және басқарылатын екі performance-маркетинг бизнесі — бірі толық циклді агенттік, екіншісі AI-first."],
+    ["Full-service performance marketing agency. 15+ years, working with the world&rsquo;s top media agencies, SaaS tools and fast-growing companies.",
+     "Полносервисное агентство performance-маркетинга. 15+ лет работы с ведущими мировыми медиаагентствами, SaaS-продуктами и быстрорастущими компаниями.",
+     "Толық циклді performance-маркетинг агенттігі. Әлемнің жетекші медиа-агенттіктерімен, SaaS құралдарымен және жылдам өсіп келе жатқан компаниялармен 15+ жыл жұмыс."],
+    ["AI-powered performance marketing and analytics. Your PPC campaigns, optimised by AI, for SaaS, B2B and eCommerce.",
+     "Performance-маркетинг и аналитика на базе ИИ. Ваши PPC-кампании, оптимизированные ИИ, для SaaS, B2B и eCommerce.",
+     "ЖИ негізіндегі performance-маркетинг және аналитика. SaaS, B2B және eCommerce үшін ЖИ оңтайландырған PPC науқандарыңыз."],
+    ["<strong>Always hiring.</strong> If you&rsquo;re good at what you do, <a href=\"#book\" class=\"textlink\">let&rsquo;s talk</a>.",
+     "<strong>Всегда нанимаю.</strong> Если вы хороши в своём деле, <a href=\"#book\" class=\"textlink\">давайте поговорим</a>.",
+     "<strong>Әрқашан жұмысқа аламын.</strong> Егер ісіңізді жақсы білсеңіз, <a href=\"#book\" class=\"textlink\">сөйлесейік</a>."],
+    ["alt=\"XYZ Lab logo\"", "alt=\"Логотип XYZ Lab\"", "alt=\"XYZ Lab логотипі\""],
+    ["alt=\"Mytheon Technologies logo\"", "alt=\"Логотип Mytheon Technologies\"", "alt=\"Mytheon Technologies логотипі\""]
+  ],
+
+  "content": [
+    [">Content</p>", ">Контент</p>", ">Контент</p>"],
+    [">Watch, read, follow</h2>", ">Смотреть, читать, подписаться</h2>", ">Көру, оқу, жазылу</h2>"],
+    ["Digital marketing tutorials &mdash; paid media, Google Ads and analytics, taught properly.",
+     "Уроки по digital-маркетингу — performance, Google Ads и аналитика, по-настоящему.",
+     "Digital-маркетинг сабақтары — performance, Google Ads және аналитика, нақты түрде."],
+    ["Life in Almaty, the nomad years, and everything in between.",
+     "Жизнь в Алматы, годы кочевника и всё, что между ними.",
+     "Алматыдағы өмір, көшпенді жылдары және арасындағының бәрі."],
+    [">The newsletter<", ">Рассылка<", ">Жаңалықтар таратылымы<"],
+    ["Occasional notes on building, marketing and living abroad.",
+     "Нерегулярные заметки о бизнесе, маркетинге и жизни за границей.",
+     "Бизнес, маркетинг және шетелдегі өмір туралы анда-санда жазбалар."],
+    [">Subscribe →<", ">Подписаться →<", ">Жазылу →<"],
+    [">Follow along<", ">Следите<", ">Бақылаңыз<"],
+    ["Where I post most often.", "Где я публикую чаще всего.", "Мен ең жиі жазатын жер."],
+    [">Connect →<", ">Связаться →<", ">Байланысу →<"],
+    ["Watch on YouTube →", "Смотреть на YouTube →", "YouTube-та көру →"]
+  ],
+
+  "now": [
+    [">Now</h2>", ">Сейчас</h2>", ">Қазір</h2>"],
+    ["Last updated: TODO", "Обновлено: TODO", "Жаңартылды: TODO"],
+    [">Building</h3>", ">Строю</h3>", ">Құрамын</h3>"],
+    [">Investing</h3>", ">Инвестирую</h3>", ">Инвестициялаймын</h3>"],
+    [">Almaty</h3>", ">Алматы</h3>", ">Алматы</h3>"],
+    [">Football</h3>", ">Футбол</h3>", ">Футбол</h3>"],
+    ["One or two lines on what you&rsquo;re building right now.",
+     "Одна-две строки о том, что вы строите прямо сейчас.",
+     "Қазір не құрып жатқаныңыз туралы бір-екі жол."],
+    ["One or two lines &mdash; dividends, property, whatever you want to say here.",
+     "Одна-две строки — дивиденды, недвижимость, что угодно.",
+     "Бір-екі жол — дивидендтер, жылжымайтын мүлік, қалағаныңыз."],
+    ["One or two lines on life in Almaty at the moment.",
+     "Одна-две строки о жизни в Алматы сейчас.",
+     "Қазіргі Алматыдағы өмір туралы бір-екі жол."],
+    ["One or two lines. Team, five-a-side, whatever fits.",
+     "Одна-две строки. Команда, мини-футбол, что подойдёт.",
+     "Бір-екі жол. Команда, шағын футбол, не сәйкес келеді."]
+  ],
+
+  "work": [
+    [">How I work</h2>", ">Как я работаю</h2>", ">Мен қалай жұмыс істеймін</h2>"],
+    ["Build online, from anywhere", "Строю онлайн, из любой точки мира", "Онлайн құрамын, кез келген жерден"],
+    ["Small teams, no bureaucracy", "Небольшие команды, без бюрократии", "Шағын командалар, бюрократиясыз"],
+    ["Always hiring good people", "Всегда нанимаю хороших людей", "Әрқашан жақсы адамдарды жұмысқа аламын"]
+  ],
+
+  "book": [
+    [">Let&rsquo;s talk</p>", ">Давайте поговорим</p>", ">Сөйлесейік</p>"],
+    ["If you&rsquo;ve read this far, we should probably talk.",
+     "Если вы дочитали досюда, нам стоит поговорить.",
+     "Осы жерге дейін оқыған болсаңыз, сөйлескеніміз жөн."],
+    ["Ask me anything &mdash; about performance marketing, building a company, or moving somewhere nobody expected.",
+     "Спрашивайте о чём угодно — о performance-маркетинге, построении компании или переезде туда, где никто не ожидал.",
+     "Кез келген сұрақ қойыңыз — performance-маркетинг, компания құру немесе ешкім күтпеген жерге көшу туралы."],
+    [">Pick a time</h3>", ">Выберите время</h3>", ">Уақыт таңдаңыз</h3>"],
+    ["The calendar loads when you need it, so the rest of the page stays fast.",
+     "Календарь загружается только когда нужен — так остальная страница остаётся быстрой.",
+     "Күнтізбе қажет болғанда ғана жүктеледі — сондықтан беттің қалған бөлігі жылдам."],
+    [">Load the calendar<", ">Загрузить календарь<", ">Күнтізбені жүктеу<"],
+    ["Calendar not loading? <a href=\"https://cal.com/sotirios-seridis/online-coffee\" target=\"_blank\" rel=\"noopener noreferrer\">Book on Cal.com →</a>",
+     "Календарь не загружается? <a href=\"https://cal.com/sotirios-seridis/online-coffee\" target=\"_blank\" rel=\"noopener noreferrer\">Забронировать на Cal.com →</a>",
+     "Күнтізбе жүктелмей жатыр ма? <a href=\"https://cal.com/sotirios-seridis/online-coffee\" target=\"_blank\" rel=\"noopener noreferrer\">Cal.com-да брондау →</a>"],
+    [">Email</span>", ">Почта</span>", ">Пошта</span>"],
+    [">Book</span>", ">Записаться</span>", ">Жазылу</span>"]
+  ],
+
+  "footer": [
+    [">Contact</h2>", ">Контакты</h2>", ">Байланыс</h2>"],
+    [">Socials</h2>", ">Соцсети</h2>", ">Әлеуметтік желілер</h2>"],
+    [">Companies</h2>", ">Компании</h2>", ">Компаниялар</h2>"],
+    [">GMT+5, Almaty<", ">GMT+5, Алматы<", ">GMT+5, Алматы<"],
+    ["© 2026 Sotirios Seridis", "© 2026 Сотириос Серидис", "© 2026 Сотириос Серидис"],
+    [">Privacy Policy<", ">Политика конфиденциальности<", ">Құпиялылық саясаты<"]
+  ],
+
+  "cta": [
+    [">Book a chat</a>\n      <button", ">Записаться на звонок</a>\n      <button", ">Қоңырауға жазылу</a>\n      <button"],
+    [">Book a chat</a>\n    </div>", ">Записаться на звонок</a>\n    </div>", ">Қоңырауға жазылу</a>\n    </div>"],
+    ["class=\"btn btn--primary fab\" id=\"fab\">Book a chat<", "class=\"btn btn--primary fab\" id=\"fab\">Записаться<", "class=\"btn btn--primary fab\" id=\"fab\">Жазылу<"]
+  ]
+}
