@@ -25,7 +25,7 @@ rows = [r for key, val in groups.items() if not key.startswith('_') for r in val
 # replacement silently rewrites part of the second
 clash = [(a[0], b[0]) for a in rows for b in rows if a[0] != b[0] and a[0] in b[0]]
 if clash:
-    print('ERROR - these English keys swallow each other:', file=sys.stderr)
+    print('ERROR: these English keys swallow each other:', file=sys.stderr)
     for a, b in clash:
         print(f'   {a!r}  is inside  {b!r}', file=sys.stderr)
     sys.exit(1)
@@ -33,7 +33,7 @@ if clash:
 # fail before writing anything if the English page has drifted
 missing = [r[0] for r in rows if r[0] not in src]
 if missing:
-    print('ERROR — these strings are in strings.json but not in index.html:', file=sys.stderr)
+    print('ERROR: these strings are in strings.json but not in index.html:', file=sys.stderr)
     for m in missing:
         print('   ' + m[:88].replace('\n', '\\n'), file=sys.stderr)
     sys.exit(1)
@@ -79,4 +79,4 @@ for code, idx in LANGS.items():
     left = len(re.findall(r'>(Story|Companies|Content|Book a chat|My story|How I work)<', page))
     print(f'  wrote {code}/index.html  ({len(rows)} strings applied, {left} untranslated markers left)')
 
-print('\ndone — review RU/KK with a native speaker before trusting the copy')
+print('\ndone: review RU/KK with a native speaker before trusting the copy')
