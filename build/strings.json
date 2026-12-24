@@ -3,7 +3,7 @@
     "Every visible string on the site, keyed by the exact English HTML as it appears in index.html.",
     "build/i18n.py asserts each 'en' value is present before replacing it, so a drift between",
     "index.html and this file fails loudly instead of producing a half-translated page.",
-    "RU and KK were machine-translated and need a native review — see 'review' flags below.",
+    "RU and KK were machine-translated and need a native review: see 'review' flags below.",
     "RU uses masculine forms throughout (the subject is male)."
   ],
   "_review": "all RU and KK strings pending native review",
@@ -14,9 +14,9 @@
       "Сотириос Серидис | Құрылтайшы, digital-маркетинг ардагері (15+ жыл)"
     ],
     [
-      "Founder of XYZ Lab and Mytheon Technologies. 15+ years in performance marketing, ex-digital nomad, now building from Almaty, Kazakhstan.",
-      "Основатель XYZ Lab и Mytheon Technologies. 15+ лет в performance-маркетинге, экс-цифровой кочевник, работаю из Алматы, Казахстан.",
-      "XYZ Lab және Mytheon Technologies құрылтайшысы. Performance-маркетингте 15+ жыл, бұрынғы цифрлық көшпенді, Алматыдан жұмыс істеймін."
+      "Founder of XYZ Lab and Mytheon Technologies. 15+ years in digital marketing and tech, ex-digital nomad, now building from Almaty, Kazakhstan.",
+      "Основатель XYZ Lab и Mytheon Technologies. 15+ лет в digital-маркетинге и технологиях, экс-цифровой кочевник, работаю из Алматы, Казахстан.",
+      "XYZ Lab және Mytheon Technologies құрылтайшысы. Digital-маркетинг пен технологияда 15+ жыл, бұрынғы цифрлық көшпенді, Қазақстанның Алматы қаласынан жұмыс істеймін."
     ],
     [
       "Full-time founder, ex-digital nomad, 15+ years in tech. Building and running companies from Almaty.",
@@ -25,8 +25,8 @@
     ],
     [
       "Sotirios Seridis, Founder and Digital Marketing Veteran",
-      "Сотириос Серидис, основатель, экс-цифровой кочевник, 15+ лет в технологиях",
-      "Сотириос Серидис, құрылтайшы, бұрынғы цифрлық көшпенді, технологияда 15+ жыл"
+      "Сотириос Серидис, основатель и ветеран digital-маркетинга",
+      "Сотириос Серидис, құрылтайшы және digital-маркетинг ардагері"
     ],
     [
       "content=\"Sotirios Seridis | Founder\"",
@@ -94,6 +94,11 @@
       "<a href=\"#content\">Content</a>",
       "<a href=\"#content\">Контент</a>",
       "<a href=\"#content\">Контент</a>"
+    ],
+    [
+      "aria-label=\"Close\"",
+      "aria-label=\"Закрыть\"",
+      "aria-label=\"Жабу\""
     ]
   ],
   "hero": [
@@ -113,19 +118,19 @@
       "Лондонда, Дубайда және Сингапурда тұрған, цифрлық көшпендіге айналған және ешкім күтпеген жерде тұрақтаған грек."
     ],
     [
-      ">15+ years in paid media<",
-      ">15+ лет в performance-маркетинге<",
-      ">Performance-маркетингте 15+ жыл<"
+      ">15+ years in Digital Marketing / Tech<",
+      ">15+ лет в digital-маркетинге / Tech<",
+      ">Digital-маркетинг / Tech саласында 15+ жыл<"
     ],
     [
-      ">2 companies<",
-      ">2 компании<",
-      ">2 компания<"
+      ">Founded x2 Companies<",
+      ">Основал 2 компании<",
+      ">2 компания құрдым<"
     ],
     [
-      ">35+ cities<",
-      ">35+ городов<",
-      ">35+ қала<"
+      ">Travelled to 35+ Cities<",
+      ">Побывал в 35+ городах<",
+      ">35+ қалада болдым<"
     ],
     [
       "Read my story ↓",
@@ -146,6 +151,16 @@
       "alt=\"Sotirios Seridis, founder of XYZ Lab and Mytheon Technologies\"",
       "alt=\"Сотириос Серидис, основатель XYZ Lab и Mytheon Technologies\"",
       "alt=\"Сотириос Серидис, XYZ Lab және Mytheon Technologies құрылтайшысы\""
+    ],
+    [
+      "Ex-WPP · Omnicom · Havas</span>",
+      "Экс-WPP · Omnicom · Havas</span>",
+      "Экс-WPP · Omnicom · Havas</span>"
+    ],
+    [
+      "London → Dubai → Singapore → Almaty",
+      "Лондон → Дубай → Сингапур → Алматы",
+      "Лондон → Дубай → Сингапур → Алматы"
     ]
   ],
   "logos": [
@@ -202,34 +217,34 @@
       ">Алматы</h3>"
     ],
     [
-      "Agency networks, big budgets, and the grounding in paid media everything else was built on.",
-      "Агентские сети, большие бюджеты и база в performance-маркетинге, на которой построено всё остальное.",
-      "Агенттік желілер, үлкен бюджеттер және қалғанының бәрі салынған performance-маркетинг негізі."
+      "My first job in digital marketing. The foundations, how to work, and British organisation.",
+      "Первая работа в digital-маркетинге. База, умение работать и британская организованность.",
+      "Digital-маркетингтегі алғашқы жұмысым. Негіздері, жұмыс істеу мәдениеті және британдық тәртіп."
     ],
     [
-      "A different market, a different pace, and a first look at building outside Europe.",
-      "Другой рынок, другой темп и первый опыт построения бизнеса за пределами Европы.",
-      "Басқа нарық, басқа қарқын және Еуропадан тыс жерде іс құрудың алғашқы тәжірибесі."
+      "Big budgets, big clients, a fast-growing market. I learned to work under pressure.",
+      "Большие бюджеты, крупные клиенты, быстрорастущий рынок. Научился работать под давлением.",
+      "Үлкен бюджеттер, ірі клиенттер, тез өсіп жатқан нарық. Қысым астында жұмыс істеуді үйрендім."
     ],
     [
-      "Asia-Pacific, and the point where working from anywhere stopped being theoretical.",
-      "Азиатско-Тихоокеанский регион и момент, когда работа из любой точки перестала быть теорией.",
-      "Азия-Тынық мұхиты аймағы және кез келген жерден жұмыс істеу теория болудан қалған сәт."
+      "A new reality in Asia-Pacific: companies like Unilever, and I started teaching digital marketing.",
+      "Новая реальность Азиатско-Тихоокеанского региона: компании уровня Unilever, и я начал преподавать digital-маркетинг.",
+      "Азия-Тынық мұхиты аймағындағы жаңа шындық: Unilever сияқты компаниялар, әрі digital-маркетингтен сабақ бере бастадым."
     ],
     [
-      "No fixed address, a laptop, and 35+ cities that taught me what I actually wanted.",
-      "Без постоянного адреса, с ноутбуком и 35+ городов, которые научили меня понимать, чего я действительно хочу.",
-      "Тұрақты мекенжайсыз, ноутбукпен және маған шын мәнінде не қалайтынымды үйреткен 35+ қала."
+      "Working from anywhere, travelling the world, and starting to build my own projects.",
+      "Работал откуда угодно, путешествовал по миру и начал создавать собственные проекты.",
+      "Кез келген жерден жұмыс істедім, әлемді араладым және өз жобаларымды құра бастадым."
     ],
     [
-      "Settled somewhere nobody expected, running two companies from it.",
-      "Осел там, где никто не ожидал, и веду отсюда две компании.",
-      "Ешкім күтпеген жерде тұрақтап, осы жерден екі компанияны басқарамын."
+      "Ended up where no one expected. Now I run both of my companies from here.",
+      "Оказался там, где никто не ожидал. Теперь веду отсюда обе свои компании.",
+      "Ешкім күтпеген жерге келдім. Қазір екі компаниямды да осы жерден басқарамын."
     ],
     [
-      "&ldquo;I never stopped solving other people&rsquo;s problems. I just started building my own things too.&rdquo;",
-      "«Я не переставал решать чужие задачи. Я просто начал строить и своё.»",
-      "«Мен басқалардың мәселелерін шешуді тоқтатқан жоқпын. Жай ғана өз ісімді де құра бастадым.»"
+      "&ldquo;I love solving business problems, and I&rsquo;m always curiously building my own projects.&rdquo;",
+      "«Я люблю решать задачи бизнеса и с неизменным любопытством создаю собственные проекты.»",
+      "«Мен бизнес мәселелерін шешкенді жақсы көремін және әрдайым қызығушылықпен өз жобаларымды құрамын.»"
     ],
     [
       "alt=\"Sotirios Seridis during the digital nomad years\"",
@@ -240,6 +255,21 @@
       "alt=\"Almaty, Kazakhstan\"",
       "alt=\"Алматы, Казахстан\"",
       "alt=\"Алматы, Қазақстан\""
+    ],
+    [
+      "alt=\"Big Ben, London\"",
+      "alt=\"Биг-Бен, Лондон\"",
+      "alt=\"Биг-Бен, Лондон\""
+    ],
+    [
+      "alt=\"Burj Khalifa, Dubai\"",
+      "alt=\"Бурдж-Халифа, Дубай\"",
+      "alt=\"Бурдж-Халифа, Дубай\""
+    ],
+    [
+      "alt=\"Marina Bay, Singapore\"",
+      "alt=\"Марина-Бэй, Сингапур\"",
+      "alt=\"Марина-Бэй, Сингапур\""
     ]
   ],
   "companies": [
@@ -254,24 +284,19 @@
       ">Менің компанияларым</h2>"
     ],
     [
-      "Two performance marketing businesses, built and run from Almaty. One a full-service agency, one AI-first.",
-      "Два бизнеса в performance-маркетинге, созданные и управляемые из Алматы, одно полносервисное агентство, другое AI-first.",
-      "Алматыда құрылған және басқарылатын екі performance-маркетинг бизнесі, бірі толық циклді агенттік, екіншісі AI-first."
+      "Two companies that work as one, built and run from Almaty: the agency, and the AI behind it.",
+      "Две компании, которые работают как одна, созданные и управляемые из Алматы: агентство и ИИ, который за ним стоит.",
+      "Бір тұтас болып жұмыс істейтін екі компания: агенттік және оның артындағы ЖИ. Алматыда құрылған және осы жерден басқарылады."
     ],
     [
-      "Full-service performance marketing agency. 15+ years, working with the world&rsquo;s top media agencies, SaaS tools and fast-growing companies.",
-      "Полносервисное агентство performance-маркетинга. 15+ лет работы с ведущими мировыми медиаагентствами, SaaS-продуктами и быстрорастущими компаниями.",
-      "Толық циклді performance-маркетинг агенттігі. Әлемнің жетекші медиа-агенттіктерімен, SaaS құралдарымен және жылдам өсіп келе жатқан компаниялармен 15+ жыл жұмыс."
+      "Full-service performance marketing agency and digital marketing training. 15+ years with the world&rsquo;s top media agencies, SaaS tools and fast-growing companies.",
+      "Агентство performance-маркетинга полного цикла и обучение digital-маркетингу. 15+ лет работы с ведущими мировыми медиаагентствами, SaaS-продуктами и быстрорастущими компаниями.",
+      "Толық циклді performance-маркетинг агенттігі және digital-маркетингке оқыту. Әлемнің жетекші медиа-агенттіктерімен, SaaS құралдарымен және жылдам өсіп келе жатқан компаниялармен 15+ жыл жұмыс."
     ],
     [
-      "AI-powered performance marketing and analytics. Your PPC campaigns, optimised by AI, for SaaS, B2B and eCommerce.",
-      "Performance-маркетинг и аналитика на базе ИИ. Ваши PPC-кампании, оптимизированные ИИ, для SaaS, B2B и eCommerce.",
-      "ЖИ негізіндегі performance-маркетинг және аналитика. SaaS, B2B және eCommerce үшін ЖИ оңтайландырған PPC науқандарыңыз."
-    ],
-    [
-      "<strong>Always hiring.</strong> If you&rsquo;re good at what you do, <a href=\"#book\" class=\"textlink\">let&rsquo;s talk</a>.",
-      "<strong>Всегда нанимаю.</strong> Если вы хороши в своём деле, <a href=\"#book\" class=\"textlink\">давайте поговорим</a>.",
-      "<strong>Әрқашан жұмысқа аламын.</strong> Егер ісіңізді жақсы білсеңіз, <a href=\"#book\" class=\"textlink\">сөйлесейік</a>."
+      "The technical AI backend of XYZ Lab. It supports the agency with AI-optimised PPC campaigns and analytics for SaaS, B2B and eCommerce.",
+      "Технический ИИ-бэкенд XYZ Lab. Поддерживает агентство: PPC-кампании, оптимизированные ИИ, и аналитика для SaaS, B2B и eCommerce.",
+      "XYZ Lab компаниясының техникалық ЖИ-бэкенді. Агенттікті қолдайды: ЖИ оңтайландырған PPC науқандары және SaaS, B2B, eCommerce үшін аналитика."
     ],
     [
       "alt=\"XYZ Lab logo\"",
@@ -296,14 +321,14 @@
       ">Контент</p>"
     ],
     [
-      ">Watch, read, follow</h2>",
-      ">Смотреть, читать, подписаться</h2>",
-      ">Көру, оқу, жазылу</h2>"
+      ">Watch and follow</h2>",
+      ">Смотрите и подписывайтесь</h2>",
+      ">Көріңіз және жазылыңыз</h2>"
     ],
     [
       "Digital marketing tutorials: paid media, Google Ads and analytics, taught properly.",
-      "Уроки по digital-маркетингу, performance, Google Ads и аналитика, по-настоящему.",
-      "Digital-маркетинг сабақтары, performance, Google Ads және аналитика, нақты түрде."
+      "Уроки по digital-маркетингу: платная реклама, Google Ads и аналитика. Объясняю как следует.",
+      "Digital-маркетинг сабақтары: ақылы жарнама, Google Ads және аналитика. Жүйелі түрде үйретемін."
     ],
     [
       "Street interviews across Almaty, Astana, Shymkent and beyond, asking locals what life here is really like. English subtitles on every video.",
@@ -311,34 +336,19 @@
       "Алматы, Астана, Шымкент және одан тыс жерлердегі көшедегі сұхбаттар: жергілікті тұрғындардан мұндағы өмір шын мәнінде қандай екенін сұраймын. Әр бейнеде ағылшын субтитрлері."
     ],
     [
-      ">The newsletter<",
-      ">Рассылка<",
-      ">Жаңалықтар таратылымы<"
+      ">Let&rsquo;s connect<",
+      ">Давайте общаться<",
+      ">Байланыста болайық<"
     ],
     [
-      "Occasional notes on building, marketing and living abroad.",
-      "Нерегулярные заметки о бизнесе, маркетинге и жизни за границей.",
-      "Бизнес, маркетинг және шетелдегі өмір туралы анда-санда жазбалар."
+      "Where I post most often. Come and say hello.",
+      "Здесь я публикую чаще всего. Заходите поздороваться.",
+      "Мен ең жиі осында жазамын. Келіп, сәлем беріңіз."
     ],
     [
-      ">Subscribe →<",
-      ">Подписаться →<",
-      ">Жазылу →<"
-    ],
-    [
-      ">Follow along<",
-      ">Следите<",
-      ">Бақылаңыз<"
-    ],
-    [
-      "Where I post most often.",
-      "Где я публикую чаще всего.",
-      "Мен ең жиі жазатын жер."
-    ],
-    [
-      ">Connect →<",
-      ">Связаться →<",
-      ">Байланысу →<"
+      ">Connect on LinkedIn →<",
+      ">Открыть LinkedIn →<",
+      ">LinkedIn-ге өту →<"
     ],
     [
       "Watch on YouTube →",
@@ -349,13 +359,8 @@
   "now": [
     [
       "<h2 class=\"h2\">What I&rsquo;m up to</h2>",
-      "<h2 class=\"h2\">Чем я занимаюсь</h2>",
-      "<h2 class=\"h2\">Немен айналысамын</h2>"
-    ],
-    [
-      "Last updated: December 2026",
-      "Обновлено: декабрь 2026",
-      "Жаңартылды: 2026 жылғы желтоқсан"
+      "<h2 class=\"h2\">Чем я сейчас занят</h2>",
+      "<h2 class=\"h2\">Қазір немен айналысып жүрмін</h2>"
     ],
     [
       ">Hiring</h3>",
@@ -378,19 +383,24 @@
       ">Жасаймын</h3>"
     ],
     [
-      "Two companies: XYZ Lab on the agency side, and Mytheon building AI-first marketing workflows for SaaS, B2B and eCommerce.",
-      "Две компании: XYZ Lab, агентство, и Mytheon, AI-first маркетинговые процессы для SaaS, B2B и eCommerce.",
-      "Екі компания: XYZ Lab, агенттік, ал Mytheon, SaaS, B2B және eCommerce үшін AI-first маркетинг процестері."
+      "<strong>Two companies.</strong> <a href=\"https://www.xyzlab.com/\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a> is the agency and the training. <a href=\"https://www.mytheon.co/\" target=\"_blank\" rel=\"noopener noreferrer\">Mytheon</a> is <strong>the AI behind it</strong>.",
+      "<strong>Две компании.</strong> <a href=\"https://www.xyzlab.com/\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a>: агентство и обучение. <a href=\"https://www.mytheon.co/\" target=\"_blank\" rel=\"noopener noreferrer\">Mytheon</a>: <strong>ИИ, который за ними стоит</strong>.",
+      "<strong>Екі компания.</strong> <a href=\"https://www.xyzlab.com/\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a>: агенттік және оқыту. <a href=\"https://www.mytheon.co/\" target=\"_blank\" rel=\"noopener noreferrer\">Mytheon</a>: <strong>олардың артындағы ЖИ</strong>."
     ],
     [
-      "Dividends and property: the slow, unexciting end of investing, and the part I spend most time thinking about.",
-      "Дивиденды и недвижимость, медленная, неинтересная часть инвестирования, о которой я думаю больше всего.",
-      "Дивидендтер мен жылжымайтын мүлік, инвестициялаудың баяу, қызықсыз бөлігі, бірақ мен ең көп ойланатыны сол."
+      "<strong>Dividends and property</strong>: the slow, unexciting end of investing, and the part I spend <strong>most time</strong> thinking about.",
+      "<strong>Дивиденды и недвижимость</strong>: медленная, скучная сторона инвестиций, о которой я думаю <strong>больше всего</strong>.",
+      "<strong>Дивидендтер мен жылжымайтын мүлік</strong>: инвестицияның баяу, қызықсыз жағы, бірақ мен <strong>ең көп</strong> ойланатыным сол."
     ],
     [
-      "Two YouTube channels: marketing tutorials on XYZ Lab, and street interviews across Kazakhstan on Best in Kazakhstan. Plus the occasional newsletter.",
-      "Два YouTube-канала: уроки по маркетингу на XYZ Lab и уличные интервью по Казахстану на Best in Kazakhstan. Плюс нерегулярная рассылка.",
-      "Екі YouTube арнасы: XYZ Lab-та маркетинг сабақтары және Best in Kazakhstan-да Қазақстан бойынша көшедегі сұхбаттар. Қосымша анда-санда жаңалықтар таратылымы."
+      "<strong>Two YouTube channels.</strong> Marketing tutorials on <a href=\"https://www.youtube.com/@xyzl\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a>, and street interviews across Kazakhstan on <a href=\"https://www.youtube.com/@bestinkz\" target=\"_blank\" rel=\"noopener noreferrer\">Best in Kazakhstan</a>.",
+      "<strong>Два YouTube-канала.</strong> Уроки по маркетингу на <a href=\"https://www.youtube.com/@xyzl\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a> и уличные интервью по всему Казахстану на <a href=\"https://www.youtube.com/@bestinkz\" target=\"_blank\" rel=\"noopener noreferrer\">Best in Kazakhstan</a>.",
+      "<strong>Екі YouTube арнасы.</strong> <a href=\"https://www.youtube.com/@xyzl\" target=\"_blank\" rel=\"noopener noreferrer\">XYZ Lab</a> арнасында маркетинг сабақтары, <a href=\"https://www.youtube.com/@bestinkz\" target=\"_blank\" rel=\"noopener noreferrer\">Best in Kazakhstan</a> арнасында бүкіл Қазақстан бойынша көшедегі сұхбаттар."
+    ],
+    [
+      "Always looking for <strong>the best people</strong> for XYZ Lab and Mytheon. <strong>Small teams, no bureaucracy.</strong> If you&rsquo;re strong at what you do, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">message me on LinkedIn</a>.",
+      "Всегда ищу <strong>лучших людей</strong> в XYZ Lab и Mytheon. <strong>Небольшие команды, без бюрократии.</strong> Если вы сильны в своём деле, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">напишите мне в LinkedIn</a>.",
+      "XYZ Lab пен Mytheon үшін әрқашан <strong>ең үздік адамдарды</strong> іздеймін. <strong>Шағын командалар, бюрократиясыз.</strong> Егер өз ісіңіздің шебері болсаңыз, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">маған LinkedIn-де жазыңыз</a>."
     ]
   ],
   "work": [
@@ -400,9 +410,9 @@
       ">Мен қалай жұмыс істеймін</p>"
     ],
     [
-      "Small teams, high standards,<br>and no bureaucracy.",
-      "Небольшие команды, высокие стандарты<br>и никакой бюрократии.",
-      "Шағын командалар, жоғары талаптар<br>және бюрократиясыз."
+      "Small teams, high standards, no bureaucracy.",
+      "Небольшие команды, высокие стандарты, никакой бюрократии.",
+      "Шағын командалар, жоғары талаптар, бюрократиясыз."
     ],
     [
       "Build online, from anywhere",
@@ -415,9 +425,9 @@
       "Алматыдан басқарылатын екі компания, әртүрлі уақыт белдеулеріндегі адамдармен."
     ],
     [
-      "Small teams, no bureaucracy",
-      "Небольшие команды, без бюрократии",
-      "Шағын командалар, бюрократиясыз"
+      ">Small teams, no bureaucracy</p>",
+      ">Небольшие команды, без бюрократии</p>",
+      ">Шағын командалар, бюрократиясыз</p>"
     ],
     [
       "Fewer people, shorter decisions, and nothing waiting on a committee.",
@@ -430,14 +440,9 @@
       "Әрқашан ең үздіктерді жұмысқа аламын"
     ],
     [
-      "Not just good. The best. If that is you, <a href=\"#book\">let&rsquo;s talk</a>.",
-      "Не просто хороших, лучших. Если это вы, <a href=\"#book\">давайте поговорим</a>.",
-      "Жай жақсы емес, ең үздік. Егер бұл сіз болсаңыз, <a href=\"#book\">сөйлесейік</a>."
-    ],
-    [
-      "Always looking for the best people for XYZ Lab and Mytheon.",
-      "Всегда ищу лучших людей в XYZ Lab и Mytheon.",
-      "XYZ Lab пен Mytheon-ға әрқашан ең үздік адамдарды іздеймін."
+      "Not just good. The best. If that is you, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">message me on LinkedIn</a>.",
+      "Не просто хороших. Лучших. Если это вы, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">напишите мне в LinkedIn</a>.",
+      "Жай жақсыларды емес, ең үздіктерді. Егер бұл сіз болсаңыз, <a href=\"https://www.linkedin.com/in/seridis/\" target=\"_blank\" rel=\"noopener noreferrer\">маған LinkedIn-де жазыңыз</a>."
     ]
   ],
   "book": [
@@ -452,19 +457,14 @@
       "<h2 class=\"h2\">Кеңеске жазылу</h2>"
     ],
     [
-      "A paid one to one call. Bring your paid media, your analytics, or the decision you are stuck on, and we will work through it together.",
-      "Платный звонок один на один. Приходите со своим performance-маркетингом, аналитикой или решением, на котором застряли, и мы разберём это вместе.",
-      "Ақылы жеке қоңырау. Performance-маркетингіңізбен, аналитикаңызбен немесе тұрып қалған шешіміңізбен келіңіз, біз оны бірге шешеміз."
+      "Let&rsquo;s chat about anything!",
+      "Поговорим о чём угодно!",
+      "Кез келген тақырыпта сөйлесейік!"
     ],
     [
       ">Pick a time</h3>",
       ">Выберите время</h3>",
       ">Уақыт таңдаңыз</h3>"
-    ],
-    [
-      "A paid one to one call. The calendar loads when you need it, so the rest of the page stays fast.",
-      "Платный звонок один на один. Календарь загружается только когда нужен, поэтому остальная страница остаётся быстрой.",
-      "Ақылы жеке қоңырау. Күнтізбе қажет болғанда ғана жүктеледі, сондықтан беттің қалған бөлігі жылдам."
     ],
     [
       ">Load the calendar<",
@@ -485,6 +485,36 @@
       ">Book</span>",
       ">Записаться</span>",
       ">Жазылу</span>"
+    ],
+    [
+      "🎯 Digital Marketing",
+      "🎯 Digital-маркетинг",
+      "🎯 Digital-маркетинг"
+    ],
+    [
+      "🚀 Business Operations",
+      "🚀 Бизнес-процессы",
+      "🚀 Бизнес-процестер"
+    ],
+    [
+      "🎓 Career Goals",
+      "🎓 Карьерные цели",
+      "🎓 Мансаптық мақсаттар"
+    ],
+    [
+      "💰 Personal Finance",
+      "💰 Личные финансы",
+      "💰 Жеке қаржы"
+    ],
+    [
+      "🌍 Moving Countries",
+      "🌍 Переезд в другую страну",
+      "🌍 Басқа елге көшу"
+    ],
+    [
+      "Or anything you feel I can help you with!",
+      "Или о любом вопросе, в котором, по-вашему, я могу помочь!",
+      "Немесе менің көмегім тиеді деп ойлаған кез келген мәселе туралы!"
     ]
   ],
   "footer": [
@@ -539,6 +569,83 @@
       "class=\"btn btn--primary fab\" id=\"fab\">Book a call</a>",
       "class=\"btn btn--primary fab\" id=\"fab\">Записаться</a>",
       "class=\"btn btn--primary fab\" id=\"fab\">Жазылу</a>"
+    ]
+  ],
+  "boxes": [
+    [
+      "<p>Full-service performance marketing agency.</p>",
+      "<p>Агентство performance-маркетинга полного цикла.</p>",
+      "<p>Толық циклді performance-маркетинг агенттігі.</p>"
+    ],
+    [
+      "<li>Paid media, Google Ads and analytics</li>",
+      "<li>Платная реклама, Google Ads и аналитика</li>",
+      "<li>Ақылы жарнама, Google Ads және аналитика</li>"
+    ],
+    [
+      "<li>Digital marketing training</li>",
+      "<li>Обучение digital-маркетингу</li>",
+      "<li>Digital-маркетингке оқыту</li>"
+    ],
+    [
+      "<li>15+ years with top media agencies, SaaS tools and fast-growing companies</li>",
+      "<li>15+ лет работы с ведущими медиаагентствами, SaaS-продуктами и быстрорастущими компаниями</li>",
+      "<li>Жетекші медиа-агенттіктермен, SaaS құралдарымен және жылдам өсіп келе жатқан компаниялармен 15+ жыл жұмыс</li>"
+    ],
+    [
+      "Visit xyzlab.com →",
+      "Перейти на xyzlab.com →",
+      "xyzlab.com сайтына өту →"
+    ],
+    [
+      "<p>The technical AI backend of XYZ Lab.</p>",
+      "<p>Технический ИИ-бэкенд XYZ Lab.</p>",
+      "<p>XYZ Lab компаниясының техникалық ЖИ-бэкенді.</p>"
+    ],
+    [
+      "<li>PPC campaigns optimised by AI</li>",
+      "<li>PPC-кампании, оптимизированные ИИ</li>",
+      "<li>ЖИ оңтайландырған PPC науқандары</li>"
+    ],
+    [
+      "<li>Marketing analytics</li>",
+      "<li>Маркетинговая аналитика</li>",
+      "<li>Маркетинг аналитикасы</li>"
+    ],
+    [
+      "<li>For SaaS, B2B and eCommerce</li>",
+      "<li>Для SaaS, B2B и eCommerce</li>",
+      "<li>SaaS, B2B және eCommerce үшін</li>"
+    ],
+    [
+      "Visit mytheon.co →",
+      "Перейти на mytheon.co →",
+      "mytheon.co сайтына өту →"
+    ],
+    [
+      "For XYZ Lab and Mytheon. We work online, in small teams, with high standards and no bureaucracy. If that sounds like you, I want to hear from you.",
+      "В XYZ Lab и Mytheon. Мы работаем онлайн, небольшими командами, с высокими стандартами и без бюрократии. Если это про вас, напишите мне.",
+      "XYZ Lab пен Mytheon үшін. Біз онлайн, шағын командаларда, жоғары талаптармен және бюрократиясыз жұмыс істейміз. Егер бұл сізге жақын болса, маған жазыңыз."
+    ],
+    [
+      "Message me on LinkedIn →",
+      "Написать мне в LinkedIn →",
+      "Маған LinkedIn-де жазу →"
+    ],
+    [
+      ">My agency years</h2>",
+      ">Мои годы в агентствах</h2>",
+      ">Агенттіктердегі жылдарым</h2>"
+    ],
+    [
+      "I learned my craft inside <strong>WPP, Omnicom and Havas</strong>. London gave me the foundations, Dubai taught me to work under pressure, and Singapore brought clients like Unilever and my first classes as a digital marketing teacher.",
+      "Я учился ремеслу в <strong>WPP, Omnicom и Havas</strong>. Лондон дал мне базу, Дубай научил работать под давлением, а в Сингапуре появились клиенты уровня Unilever и мои первые занятия в роли преподавателя digital-маркетинга.",
+      "Мен кәсібімді <strong>WPP, Omnicom және Havas</strong> ішінде үйрендім. Лондон маған негіз берді, Дубай қысым астында жұмыс істеуге үйретті, ал Сингапурда Unilever сияқты клиенттермен жұмыс істеп, digital-маркетингтен алғашқы сабақтарымды бердім."
+    ],
+    [
+      "See how I got here ↓",
+      "Как я сюда пришёл ↓",
+      "Бұл жерге қалай келдім ↓"
     ]
   ]
 }
