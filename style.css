@@ -256,7 +256,6 @@ button { font: inherit; }
 .tl__photo span { font-size: 11px; color: var(--ink-muted); padding: 8px; text-align: center; }
 .tl__dot { width: 11px; height: 11px; border-radius: 50%; background: var(--amber); border: 2px solid var(--canvas); margin: 16px auto 14px; }
 .tl__place { font-family: var(--display); font-size: 20px; font-weight: 500; }
-.tl__years { font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--amber-text); margin: 4px 0 8px; }
 .tl__note { font-size: 15px; color: var(--ink-muted); line-height: 1.55; }
 
 .quote {

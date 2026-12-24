@@ -128,11 +128,6 @@
       ">35+ қала<"
     ],
     [
-      ">Book a chat</a>\n            <a href=\"#story\"",
-      ">Записаться на звонок</a>\n            <a href=\"#story\"",
-      ">Қоңырауға жазылу</a>\n            <a href=\"#story\""
-    ],
-    [
       "Read my story ↓",
       "Моя история ↓",
       "Менің тарихым ↓"
@@ -207,21 +202,6 @@
       ">Алматы</h3>"
     ],
     [
-      "</span> years</p>",
-      "</span> годы</p>",
-      "</span> жылдар</p>"
-    ],
-    [
-      "</span> years · 35+ cities</p>",
-      "</span> годы · 35+ городов</p>",
-      "</span> жылдар · 35+ қала</p>"
-    ],
-    [
-      "</span>, now</p>",
-      "</span>, сейчас</p>",
-      "</span>, қазір</p>"
-    ],
-    [
       "Agency networks, big budgets, and the grounding in paid media everything else was built on.",
       "Агентские сети, большие бюджеты и база в performance-маркетинге, на которой построено всё остальное.",
       "Агенттік желілер, үлкен бюджеттер және қалғанының бәрі салынған performance-маркетинг негізі."
@@ -237,9 +217,9 @@
       "Азия-Тынық мұхиты аймағы және кез келген жерден жұмыс істеу теория болудан қалған сәт."
     ],
     [
-      "No fixed address, a laptop, and the years that taught me what I actually wanted.",
-      "Без постоянного адреса, с ноутбуком, годы, которые научили меня понимать, чего я действительно хочу.",
-      "Тұрақты мекенжайсыз, ноутбукпен, маған шын мәнінде не қалайтынымды үйреткен жылдар."
+      "No fixed address, a laptop, and 35+ cities that taught me what I actually wanted.",
+      "Без постоянного адреса, с ноутбуком и 35+ городов, которые научили меня понимать, чего я действительно хочу.",
+      "Тұрақты мекенжайсыз, ноутбукпен және маған шын мәнінде не қалайтынымды үйреткен 35+ қала."
     ],
     [
       "Settled somewhere nobody expected, running two companies from it.",
@@ -462,19 +442,19 @@
   ],
   "book": [
     [
-      ">Let&rsquo;s talk</p>",
-      ">Давайте поговорим</p>",
-      ">Сөйлесейік</p>"
+      "<p class=\"eyebrow\">Consulting</p>",
+      "<p class=\"eyebrow\">Консалтинг</p>",
+      "<p class=\"eyebrow\">Консалтинг</p>"
     ],
     [
-      "If you&rsquo;ve read this far, we should probably talk.",
-      "Если вы дочитали досюда, нам стоит поговорить.",
-      "Осы жерге дейін оқыған болсаңыз, сөйлескеніміз жөн."
+      "<h2 class=\"h2\">Book a consultation</h2>",
+      "<h2 class=\"h2\">Записаться на консультацию</h2>",
+      "<h2 class=\"h2\">Кеңеске жазылу</h2>"
     ],
     [
-      "Ask me anything about performance marketing, building a company, or moving somewhere nobody expected.",
-      "Спрашивайте о чём угодно, о performance-маркетинге, построении компании или переезде туда, где никто не ожидал.",
-      "Кез келген сұрақ қойыңыз, performance-маркетинг, компания құру немесе ешкім күтпеген жерге көшу туралы."
+      "A paid one to one call. Bring your paid media, your analytics, or the decision you are stuck on, and we will work through it together.",
+      "Платный звонок один на один. Приходите со своим performance-маркетингом, аналитикой или решением, на котором застряли, и мы разберём это вместе.",
+      "Ақылы жеке қоңырау. Performance-маркетингіңізбен, аналитикаңызбен немесе тұрып қалған шешіміңізбен келіңіз, біз оны бірге шешеміз."
     ],
     [
       ">Pick a time</h3>",
@@ -482,9 +462,9 @@
       ">Уақыт таңдаңыз</h3>"
     ],
     [
-      "The calendar loads when you need it, so the rest of the page stays fast.",
-      "Календарь загружается только когда нужен, так остальная страница остаётся быстрой.",
-      "Күнтізбе қажет болғанда ғана жүктеледі, сондықтан беттің қалған бөлігі жылдам."
+      "A paid one to one call. The calendar loads when you need it, so the rest of the page stays fast.",
+      "Платный звонок один на один. Календарь загружается только когда нужен, поэтому остальная страница остаётся быстрой.",
+      "Ақылы жеке қоңырау. Күнтізбе қажет болғанда ғана жүктеледі, сондықтан беттің қалған бөлігі жылдам."
     ],
     [
       ">Load the calendar<",
@@ -541,19 +521,24 @@
   ],
   "cta": [
     [
-      ">Book a chat</a>\n      <button",
-      ">Записаться на звонок</a>\n      <button",
-      ">Қоңырауға жазылу</a>\n      <button"
+      "class=\"btn btn--primary btn--sm nav__cta\">Book a call</a>",
+      "class=\"btn btn--primary btn--sm nav__cta\">Записаться</a>",
+      "class=\"btn btn--primary btn--sm nav__cta\">Жазылу</a>"
     ],
     [
-      ">Book a chat</a>\n    </div>",
-      ">Записаться на звонок</a>\n    </div>",
-      ">Қоңырауға жазылу</a>\n    </div>"
+      "<a href=\"#book\">Book a call</a>",
+      "<a href=\"#book\">Записаться на звонок</a>",
+      "<a href=\"#book\">Қоңырауға жазылу</a>"
     ],
     [
-      "class=\"btn btn--primary fab\" id=\"fab\">Book a chat<",
-      "class=\"btn btn--primary fab\" id=\"fab\">Записаться<",
-      "class=\"btn btn--primary fab\" id=\"fab\">Жазылу<"
+      "class=\"btn btn--primary\" id=\"heroCta\">Book a call</a>",
+      "class=\"btn btn--primary\" id=\"heroCta\">Записаться на звонок</a>",
+      "class=\"btn btn--primary\" id=\"heroCta\">Қоңырауға жазылу</a>"
+    ],
+    [
+      "class=\"btn btn--primary fab\" id=\"fab\">Book a call</a>",
+      "class=\"btn btn--primary fab\" id=\"fab\">Записаться</a>",
+      "class=\"btn btn--primary fab\" id=\"fab\">Жазылу</a>"
     ]
   ]
 }
