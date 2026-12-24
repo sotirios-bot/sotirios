@@ -21,6 +21,15 @@ groups = json.load(open(os.path.join(ROOT, 'build', 'strings.json'), encoding='u
 
 rows = [r for key, val in groups.items() if not key.startswith('_') for r in val]
 
+# a short key must never be a substring of a longer one, or the first
+# replacement silently rewrites part of the second
+clash = [(a[0], b[0]) for a in rows for b in rows if a[0] != b[0] and a[0] in b[0]]
+if clash:
+    print('ERROR - these English keys swallow each other:', file=sys.stderr)
+    for a, b in clash:
+        print(f'   {a!r}  is inside  {b!r}', file=sys.stderr)
+    sys.exit(1)
+
 # fail before writing anything if the English page has drifted
 missing = [r[0] for r in rows if r[0] not in src]
 if missing:

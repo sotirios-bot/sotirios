@@ -19,11 +19,6 @@
       "XYZ Lab және Mytheon Technologies құрылтайшысы. Performance-маркетингте 15+ жыл, бұрынғы цифрлық көшпенді, Алматыдан жұмыс істеймін."
     ],
     [
-      "Sotirios Seridis | Founder",
-      "Сотириос Серидис | Основатель",
-      "Сотириос Серидис | Құрылтайшы"
-    ],
-    [
       "Full-time founder, ex-digital nomad, 15+ years in tech. Building and running companies from Almaty.",
       "Основатель на полную, экс-цифровой кочевник, 15+ лет в технологиях. Строю и веду компании из Алматы.",
       "Толық уақытты құрылтайшы, бұрынғы цифрлық көшпенді, технологияда 15+ жыл. Алматыдан компаниялар құрып, басқарамын."
@@ -32,6 +27,11 @@
       "Sotirios Seridis, Founder and Digital Marketing Veteran",
       "Сотириос Серидис, основатель, экс-цифровой кочевник, 15+ лет в технологиях",
       "Сотириос Серидис, құрылтайшы, бұрынғы цифрлық көшпенді, технологияда 15+ жыл"
+    ],
+    [
+      "content=\"Sotirios Seridis | Founder\"",
+      "content=\"Сотириос Серидис | Основатель\"",
+      "content=\"Сотириос Серидис | Құрылтайшы\""
     ]
   ],
   "ui": [
@@ -44,21 +44,6 @@
       ">Story<",
       ">История<",
       ">Тарих<"
-    ],
-    [
-      ">Companies<",
-      ">Компании<",
-      ">Компаниялар<"
-    ],
-    [
-      ">Content<",
-      ">Контент<",
-      ">Контент<"
-    ],
-    [
-      ">Now<",
-      ">Сейчас<",
-      ">Қазір<"
     ],
     [
       "aria-label=\"Open menu\"",
@@ -79,6 +64,36 @@
       "aria-label=\"Where I have worked\"",
       "aria-label=\"Где я работал\"",
       "aria-label=\"Мен қайда жұмыс істедім\""
+    ],
+    [
+      "<a href=\"#now\" class=\"nav__link\">Right now</a>",
+      "<a href=\"#now\" class=\"nav__link\">Прямо сейчас</a>",
+      "<a href=\"#now\" class=\"nav__link\">Дәл қазір</a>"
+    ],
+    [
+      "<a href=\"#now\">Right now</a>",
+      "<a href=\"#now\">Прямо сейчас</a>",
+      "<a href=\"#now\">Дәл қазір</a>"
+    ],
+    [
+      "<a href=\"#companies\" class=\"nav__link\">Companies</a>",
+      "<a href=\"#companies\" class=\"nav__link\">Компании</a>",
+      "<a href=\"#companies\" class=\"nav__link\">Компаниялар</a>"
+    ],
+    [
+      "<a href=\"#companies\">Companies</a>",
+      "<a href=\"#companies\">Компании</a>",
+      "<a href=\"#companies\">Компаниялар</a>"
+    ],
+    [
+      "<a href=\"#content\" class=\"nav__link\">Content</a>",
+      "<a href=\"#content\" class=\"nav__link\">Контент</a>",
+      "<a href=\"#content\" class=\"nav__link\">Контент</a>"
+    ],
+    [
+      "<a href=\"#content\">Content</a>",
+      "<a href=\"#content\">Контент</a>",
+      "<a href=\"#content\">Контент</a>"
     ]
   ],
   "hero": [
@@ -353,9 +368,9 @@
   ],
   "now": [
     [
-      ">Now</h2>",
-      ">Сейчас</h2>",
-      ">Қазір</h2>"
+      "<h2 class=\"h2\">What I&rsquo;m up to</h2>",
+      "<h2 class=\"h2\">Чем я занимаюсь</h2>",
+      "<h2 class=\"h2\">Немен айналысамын</h2>"
     ],
     [
       "Last updated: December 2026",
@@ -514,9 +529,9 @@
       ">GMT+5, Алматы<"
     ],
     [
-      "© 2026 Sotirios Seridis",
-      "© 2026 Сотириос Серидис",
-      "© 2026 Сотириос Серидис"
+      "© 2027 Sotirios Seridis",
+      "© 2027 Сотириос Серидис",
+      "© 2027 Сотириос Серидис"
     ],
     [
       ">Privacy Policy<",
