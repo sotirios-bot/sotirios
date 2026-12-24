@@ -252,9 +252,9 @@
       "alt=\"Сотириос Серидис цифрлық көшпенді жылдарында\""
     ],
     [
-      "alt=\"Almaty, Kazakhstan\"",
-      "alt=\"Алматы, Казахстан\"",
-      "alt=\"Алматы, Қазақстан\""
+      "alt=\"Hotel Kazakhstan in Almaty, framed by golden autumn trees\"",
+      "alt=\"Гостиница «Казахстан» в Алматы среди золотых осенних деревьев\"",
+      "alt=\"Алматыдағы «Қазақстан» қонақүйі, алтын күз ағаштары арасында\""
     ],
     [
       "alt=\"Big Ben, London\"",
@@ -564,11 +564,6 @@
       "class=\"btn btn--primary\" id=\"heroCta\">Book a call</a>",
       "class=\"btn btn--primary\" id=\"heroCta\">Записаться на звонок</a>",
       "class=\"btn btn--primary\" id=\"heroCta\">Қоңырауға жазылу</a>"
-    ],
-    [
-      "class=\"btn btn--primary fab\" id=\"fab\" hidden>Book a call</a>",
-      "class=\"btn btn--primary fab\" id=\"fab\" hidden>Записаться</a>",
-      "class=\"btn btn--primary fab\" id=\"fab\" hidden>Жазылу</a>"
     ]
   ],
   "boxes": [
