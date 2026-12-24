@@ -318,8 +318,9 @@ dialog:not([open]) { display: none; }   /* keeps the boxes hidden in browsers to
   margin-top: clamp(40px, 5vw, 64px); padding: 4px 0 4px 26px;
   border-left: 3px solid var(--amber);
   font-family: var(--display); font-size: clamp(21px, 2.6vw, 28px);
-  line-height: 1.35; max-width: 34rem;
+  line-height: 1.35; max-width: 24em;
 }
+.quote span { display: block; text-wrap: balance; }   /* one sentence per block, each ends on its emoji */
 
 /* ══════════ COMPANIES (index grid) ══════════ */
 .idx { border-top: 1px solid var(--hairline); }
