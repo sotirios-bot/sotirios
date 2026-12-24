@@ -437,14 +437,6 @@ dialog:not([open]) { display: none; }   /* keeps the boxes hidden in browsers to
   margin: 10px 0 -.17em; user-select: none; white-space: nowrap;
 }
 
-/* ══════════ FLOATING CTA ══════════ */
-.fab {
-  position: fixed; right: 20px; bottom: 20px; z-index: 90;
-  box-shadow: 0 10px 30px rgba(28,26,23,.22);
-  transition: opacity .25s, transform .25s;
-}
-.fab[hidden] { display: inline-flex !important; opacity: 0; visibility: hidden; transform: translateY(14px); pointer-events: none; }
-
 /* ══════════ PRIVACY PAGE (kept) ══════════ */
 .policy { padding: clamp(48px, 6vw, 80px) 0; }
 .policy__inner { max-width: 46rem; }

@@ -33,7 +33,7 @@
   <link rel="preload" as="image" type="image/avif" href="/img/portrait-840.avif" imagesrcset="/img/portrait-480.avif 480w, /img/portrait-840.avif 840w, /img/portrait-1260.avif 1260w" imagesizes="(max-width: 1024px) 360px, 420px" fetchpriority="high" />
   <link rel="preload" as="font" type="font/woff2" href="/fonts/literata-cyrillic.woff2" crossorigin />
   <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-cyrillic.woff2" crossorigin />
-  <link rel="stylesheet" href="/style.css?v=20261224q" />
+  <link rel="stylesheet" href="/style.css?v=20261224r" />
   <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"Person","@id":"https://www.sotirios-seridis.com/#person","name":"Sotirios Seridis","alternateName":["Σωτήριος Σερίδης","Сотириос Серидис"],"url":"https://www.sotirios-seridis.com/","image":"https://www.sotirios-seridis.com/og-cover.png","jobTitle":"Founder","description":"Founder, ex-digital nomad, 15+ years in digital marketing and tech.","nationality":{"@type":"Country","name":"Greece"},"address":{"@type":"PostalAddress","addressLocality":"Almaty","addressCountry":"KZ"},"email":"mailto:sotirios@xyzlab.com","knowsAbout":["Performance Marketing","PPC","Google Ads","Digital Marketing","Marketing Analytics","AI in Marketing","SaaS Growth","Remote Work"],"knowsLanguage":[{"@type":"Language","name":"English"},{"@type":"Language","name":"Greek"},{"@type":"Language","name":"Russian"}],"sameAs":["https://www.linkedin.com/in/seridis/","https://www.youtube.com/@bestinkz","https://www.xyzlab.com/","https://www.mytheon.co/"],"worksFor":[{"@id":"https://www.sotirios-seridis.com/#xyzlab"},{"@id":"https://www.sotirios-seridis.com/#mytheon"}],"founder":[{"@id":"https://www.sotirios-seridis.com/#xyzlab"},{"@id":"https://www.sotirios-seridis.com/#mytheon"}]},
@@ -168,7 +168,7 @@
             <p class="tl__note">35+ қала, бір ноутбук, тұрақты мекенжай жоқ. Өз жобаларымды рейстер арасында құрдым.</p>
           </li>
           <li class="tl__stop">
-            <div class="tl__photo"><picture><source type="image/avif" srcset="/img/city-almaty-320.avif 320w, /img/city-almaty-640.avif 640w" sizes="(max-width: 680px) 84px, (max-width: 1024px) 31vw, 200px" /><img src="/img/city-almaty-640.webp" srcset="/img/city-almaty-320.webp 320w, /img/city-almaty-640.webp 640w" sizes="(max-width: 680px) 84px, (max-width: 1024px) 31vw, 200px" alt="Алматы, Қазақстан" width="640" height="853" loading="lazy" decoding="async" /></picture></div>
+            <div class="tl__photo"><picture><source type="image/avif" srcset="/img/city-almaty-hotel-320.avif 320w, /img/city-almaty-hotel-640.avif 640w" sizes="(max-width: 680px) 84px, (max-width: 1024px) 31vw, 200px" /><img src="/img/city-almaty-hotel-640.webp" srcset="/img/city-almaty-hotel-320.webp 320w, /img/city-almaty-hotel-640.webp 640w" sizes="(max-width: 680px) 84px, (max-width: 1024px) 31vw, 200px" alt="Алматыдағы «Қазақстан» қонақүйі, алтын күз ағаштары арасында" width="640" height="853" loading="lazy" decoding="async" /></picture></div>
             <span class="tl__dot" aria-hidden="true"></span>
             <h3 class="tl__place">Алматы</h3>
             <p class="tl__note">Мұны ешкім күтпеген, тіпті өзім де. Қазір бұл менің үйім, екі компаниямды да осы жерден басқарамын.</p>
@@ -417,7 +417,6 @@
     <div class="footer__wordmark" aria-hidden="true">SOTIRIOS</div>
   </footer>
 
-  <a href="#book" class="btn btn--primary fab" id="fab" hidden>Жазылу</a>
 
   <script>
   (function () {
@@ -453,17 +452,6 @@
         if (e.target === d || e.target.closest('.box__x, a[href^="#"]')) d.close();
       });
     });
-
-    var fab = document.getElementById('fab');
-    var watch = [document.getElementById('heroCta'), document.getElementById('book')].filter(Boolean);
-    if ('IntersectionObserver' in window && watch.length) {
-      var onScreen = new Set();
-      var fio = new IntersectionObserver(function (es) {
-        es.forEach(function (e) { e.isIntersecting ? onScreen.add(e.target) : onScreen['delete'](e.target); });
-        fab.hidden = onScreen.size > 0;
-      }, { threshold: 0 });
-      watch.forEach(function (el) { fio.observe(el); });
-    }
 
     var calLoaded = false;
     function loadCal() {
