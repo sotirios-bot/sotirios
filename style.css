@@ -293,30 +293,41 @@ button { font: inherit; }
 .idx__hire + .idx__hire--paid { border-top: 0; }
 
 /* ══════════ CONTENT BENTO ══════════ */
-.bento { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: minmax(0, auto); gap: 16px; align-items: stretch; }
+/* No thumbnails: the channel marks and type carry it, so there are no
+   image placeholders waiting on assets and nothing extra to download. */
+.bento { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
 .card {
-  display: flex; flex-direction: column; gap: 10px;
+  display: flex; flex-direction: column; align-items: flex-start; gap: 9px;
   background: var(--surface); border: 1px solid var(--hairline);
-  border-radius: var(--radius); padding: 24px;
-  transition: border-color .18s, transform .18s;
+  border-radius: var(--radius); padding: 28px;
+  transition: border-color .18s, transform .18s, background .18s;
 }
-.card:hover { border-color: var(--hairline-2); transform: translateY(-2px); }
-.card--lg { grid-column: span 2; grid-row: span 2; }
-.card--md { grid-column: span 2; }
-.card--sm { grid-column: span 2; }
-.card__thumb {
-  width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius-s);
-  background: var(--surface-warm); border: 1px dashed var(--hairline-2);
+.card:hover { transform: translateY(-3px); border-color: var(--hairline-2); }
+.card--lg  { grid-column: span 2; }
+.card--md  { grid-column: span 1; }
+.card--wide{ grid-column: span 2; }
+.card--sm  { grid-column: span 1; }
+.card--yt:hover { background: #FFF4F2; border-color: rgba(255,0,0,.3); }
+
+.card__mark {
   display: flex; align-items: center; justify-content: center;
-  font-size: 11px; color: var(--ink-muted); text-align: center; padding: 10px;
-  margin-bottom: 4px;
+  width: 44px; height: 44px; border-radius: 13px; margin-bottom: 6px;
 }
-.card--lg .card__thumb { aspect-ratio: 16 / 10; }
-.card__kind { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--amber-text); }
-.card__title { font-family: var(--display); font-size: 21px; font-weight: 500; line-height: 1.25; }
-.card--lg .card__title { font-size: 26px; }
-.card__desc { font-size: 15px; color: var(--ink-muted); line-height: 1.5; }
-.card__go { margin-top: auto; padding-top: 10px; font-size: 14px; font-weight: 600; color: var(--blue); }
+.card__mark svg { width: 22px; height: 22px; }
+.card__mark--yt   { background: #FF0000; }
+.card__mark--yt svg { fill: #fff; stroke: none; }
+.card__mark--mail { background: var(--amber); }
+.card__mark--mail svg { fill: none; stroke: #fff; stroke-width: 1.8; }
+.card__mark--li   { background: var(--blue); }
+.card__mark--li svg { fill: #fff; stroke: none; }
+
+.card__kind { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-muted); }
+.card__title { font-family: var(--display); font-size: 23px; font-weight: 500; line-height: 1.2; letter-spacing: -.01em; }
+.card--lg .card__title { font-size: clamp(26px, 3vw, 34px); }
+.card__desc { font-size: 15px; color: var(--ink-muted); line-height: 1.6; }
+.card--lg .card__desc { font-size: 16px; max-width: 34rem; }
+.card__go { margin-top: auto; padding-top: 14px; font-size: 14px; font-weight: 600; color: var(--blue); }
+.card--yt .card__go { color: #C40000; }
 
 /* ══════════ NOW ══════════ */
 .now__head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 14px; }
@@ -434,7 +445,8 @@ button { font: inherit; }
   .tl__track { grid-template-columns: repeat(3, 1fr); row-gap: 36px; }
   .tl__track::before { display: none; }
   .bento { grid-template-columns: repeat(2, 1fr); }
-  .card--lg, .card--md, .card--sm { grid-column: span 1; grid-row: auto; }
+  .card--lg, .card--wide { grid-column: span 2; }
+  .card--md, .card--sm { grid-column: span 1; }
   .now__grid { grid-template-columns: repeat(2, 1fr); }
   .contacts { grid-template-columns: repeat(2, 1fr); }
   .logos__grid { grid-template-columns: repeat(3, 1fr); }
@@ -460,6 +472,7 @@ button { font: inherit; }
   .idx__cell { border-left: 0; min-height: 0; gap: 26px; }
   .idx__foot { flex-direction: column; align-items: flex-start; gap: 12px; }
   .bento, .now__grid, .contacts { grid-template-columns: 1fr; }
+  .card--lg, .card--wide, .card--md, .card--sm { grid-column: span 1; }
   .footer__cols { grid-template-columns: 1fr; gap: 26px; }
   .logos__grid { grid-template-columns: repeat(2, 1fr); }
   .logos__cell { border-left: 1px solid var(--hairline); border-top: 1px solid var(--hairline); }
