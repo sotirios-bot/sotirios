@@ -1,51 +1,48 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google Tag Manager -->
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-  })(window,document,'script','dataLayer','GTM-53PJ25VD');</script>
-  <!-- End Google Tag Manager -->
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy | Sotirios Seridis</title>
   <meta name="description" content="How this site collects, uses and protects your information." />
   <link rel="canonical" href="https://www.sotirios-seridis.com/privacy.html" />
   <meta name="robots" content="noindex, follow" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="icon" type="image/x-icon" href="favicon.ico" />
-  <link rel="icon" type="image/png" href="favicon.png" />
-  <link rel="stylesheet" href="/style.css?v=202612061211" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="preload" as="font" type="font/woff2" href="/fonts/inter-latin.woff2" crossorigin />
+  <link rel="stylesheet" href="/style.css?v=20261224c" />
 </head>
 <body>
-  <!-- Google Tag Manager (noscript) -->
-  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53PJ25VD"
-  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-  <!-- End Google Tag Manager -->
 
-  <!-- NAV -->
-  <header class="nav">
+  <header class="nav" id="nav">
     <div class="container nav__inner">
-      <a href="index.html" class="nav__logo">Sotirios Seridis</a>
-      <nav class="nav__links">
-        <a href="https://calendly.com/sotirios/let-s-talk" target="_blank" class="nav__link">📞 Discovery Call</a>
-        <a href="https://api.whatsapp.com/send/?phone=6594260742" target="_blank" class="nav__link nav__link--whatsapp">💬 WhatsApp</a>
-        <a href="index.html#contact" class="nav__link nav__link--cta">Contact</a>
+      <a href="/" class="nav__logo">Sotirios Seridis</a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="/#story" class="nav__link">Story</a>
+        <a href="/#companies" class="nav__link">Companies</a>
+        <a href="/#content" class="nav__link">Content</a>
+        <a href="/#now" class="nav__link">Now</a>
       </nav>
-      <button class="nav__burger" aria-label="Open menu" onclick="toggleMenu()">☰</button>
+      <div class="lang" role="group" aria-label="Language">
+        <a href="/" class="lang__opt lang__opt--on" hreflang="en" lang="en" aria-current="true">EN</a>
+        <a href="/ru/" class="lang__opt" hreflang="ru" lang="ru">RU</a>
+        <a href="/kk/" class="lang__opt" hreflang="kk" lang="kk">KZ</a>
+      </div>
+      <a href="/#book" class="btn btn--primary btn--sm nav__cta">Book a chat</a>
+      <button class="nav__burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu" id="burger">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
     </div>
-    <div class="nav__mobile" id="mobileMenu">
-      <a href="https://calendly.com/sotirios/let-s-talk" target="_blank">📞 Discovery Call</a>
-      <a href="https://api.whatsapp.com/send/?phone=6594260742" target="_blank">💬 WhatsApp</a>
-      <a href="index.html#contact" onclick="toggleMenu()">Contact</a>
+    <div class="container nav__mobile" id="menu">
+      <a href="/#story">Story</a>
+      <a href="/#companies">Companies</a>
+      <a href="/#content">Content</a>
+      <a href="/#now">Now</a>
+      <a href="/#book">Book a chat</a>
     </div>
   </header>
 
-  <!-- CONTENT -->
+
   <main class="policy">
     <div class="container policy__inner">
 
@@ -113,39 +110,38 @@
 
   <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer__inner">
-      <h3 class="footer__title">Let's Work Together</h3>
+    <div class="container">
       <div class="footer__cols">
         <div>
-          <h4 class="footer__subtitle">Contact</h4>
+          <h2 class="footer__subtitle">Contact</h2>
           <ul class="footer__list">
-            <li>📧 <a href="mailto:sotirios@xyzlab.com">sotirios@xyzlab.com</a></li>
-            <li>📲 <a href="https://api.whatsapp.com/send/?phone=6594260742" target="_blank">+65 9426 0742 (WhatsApp)</a></li>
-            <li>🌎 GMT+5</li>
+            <li><a href="mailto:sotirios@xyzlab.com">sotirios@xyzlab.com</a></li>
+            <li>GMT+5, Almaty</li>
           </ul>
         </div>
         <div>
-          <h4 class="footer__subtitle">Socials</h4>
+          <h2 class="footer__subtitle">Socials</h2>
           <ul class="footer__list">
-            <li>💻 <a href="https://www.linkedin.com/in/seridis/" target="_blank">LinkedIn</a></li>
-            <li>🎥 <a href="https://www.youtube.com/@xyzl" target="_blank">Digital Marketing Tutorials</a></li>
+            <li><a href="https://www.linkedin.com/in/seridis/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.youtube.com/@GreekInLowLatency" target="_blank" rel="noopener noreferrer">YouTube</a></li>
           </ul>
         </div>
         <div>
-          <h4 class="footer__subtitle">Companies</h4>
+          <h2 class="footer__subtitle">Companies</h2>
           <ul class="footer__list">
-            <li><a href="https://www.xyzlab.com/" target="_blank">XYZ Lab</a></li>
-            <li><a href="https://www.mytheon.co/" target="_blank">Mytheon Technologies</a></li>
+            <li><a href="https://www.xyzlab.com/" target="_blank" rel="noopener noreferrer">XYZ Lab</a></li>
+            <li><a href="https://www.mytheon.co/" target="_blank" rel="noopener noreferrer">Mytheon Technologies</a></li>
           </ul>
         </div>
       </div>
     </div>
     <div class="footer__bottom">
       <div class="container footer__bottom-inner">
-        <p>© 2026 by Sotirios Seridis, Powered by <a href="https://www.xyzlab.com/" target="_blank" class="footer__link">XYZ Lab</a></p>
-        <a href="privacy.html" class="footer__privacy">Privacy Policy</a>
+        <p>© 2026 Sotirios Seridis</p>
+        <a href="/privacy.html" class="footer__privacy">Privacy Policy</a>
       </div>
     </div>
+    <div class="footer__wordmark" aria-hidden="true">SOTIRIOS</div>
   </footer>
 
   <script>
@@ -155,5 +151,14 @@
     }
   </script>
 
+  <script>
+  (function(){function gtm(){window.dataLayer=window.dataLayer||[];window.dataLayer.push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=document.getElementsByTagName('script')[0],j=document.createElement('script');j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id=GTM-53PJ25VD';f.parentNode.insertBefore(j,f);}
+  if('requestIdleCallback' in window)requestIdleCallback(gtm,{timeout:3000});else addEventListener('load',function(){setTimeout(gtm,900);});
+  var b=document.getElementById('burger'),m=document.getElementById('menu');
+  if(b&&m){b.addEventListener('click',function(){var o=m.classList.toggle('nav__mobile--open');b.setAttribute('aria-expanded',o?'true':'false');});}
+  var n=document.getElementById('nav');if(n){var s=function(){n.classList.toggle('nav--stuck',window.scrollY>8);};s();addEventListener('scroll',s,{passive:true});}
+  })();
+  </script>
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-53PJ25VD" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 </body>
 </html>
